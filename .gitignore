@@ -1,0 +1,16 @@
+# Competition data: subject to the competition rules, never versioned
+data/
+submissions/
+*.csv
+!reports/*.csv
+*.xlsx
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+.vscode/
